@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Hi 👋, I'm Ayush Vishwakarma <br>A web development intern 🚀 focused on building clean , responsive , and well-structured websites using HTML , CSS , and JavaScript , while continuously improving my frontend development skills through hands-on projects.<br>I’m currently working on Developing personal portfolio websites and frontend projects to strengthen core web development concepts.<br>I’m looking to collaborate onFrontend web development projects where I can contribute, learn, and improve my practical skills.<br>I’m looking for help with Writing better JavaScript logic and understanding real-world frontend workflows.<br>I’m currently learningJavaScript, responsive design principles, and Git & GitHub for version control.<br>⚡ Fun fact I enjoy breaking down designs into small components and building them step by step.<br>
 
 
